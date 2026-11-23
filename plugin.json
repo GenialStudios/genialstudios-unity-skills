@@ -1,0 +1,16 @@
+{
+  "name": "genialstudios-unity",
+  "displayName": "GenialStudios Unity Standards",
+  "version": "0.1.0",
+  "description": "GenialStudios C# coding standards, clean MonoBehaviour architecture, Netcode for GameObjects (NGO), New Input System, project structure, refactoring safety, and NUnit testing skills for Unity 6+.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Review and refactor this script following GenialStudios C# and architecture standards.",
+    "Set up a new module under Assets/!_Project/ with Runtime, Editor, and EditMode test .asmdef files.",
+    "Create a server-authoritative NetworkBehaviour with reactive NetworkVariables and validated RPCs."
+  ],
+  "author": {
+    "name": "GenialStudios"
+  }
+}
+
