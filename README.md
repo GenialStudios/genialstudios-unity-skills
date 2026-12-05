@@ -7,12 +7,13 @@
 **Opinionated Unity 6+ engineering rules and modular C# skills for Antigravity**  
 *Explicit C# · Awaitable Async · Zero-GC Pooling · Addressables · New Input System · Netcode (NGO) · NUnit · Safe Refactoring*
 
-[![Unity](https://img.shields.io/badge/Unity-6%2B-000000?logo=unity&logoColor=white)](https://unity.com)
+[![Unity](https://img.shields.io/badge/Unity-6%2B-222C37?logo=unity&logoColor=white)](https://unity.com)
 [![Antigravity](https://img.shields.io/badge/Antigravity-Plugin-5d5bd6)](#quick-start)
 [![Version](https://img.shields.io/badge/Version-0.2.0-0071C5)](plugin.json)
+[![Built with AI-Assisted](https://img.shields.io/badge/Built%20with-AI--Assisted-7c3aed)](#about--support)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[What's Included](#whats-included) · [How It Works](#how-it-works) · [Quick Start](#quick-start) · [Repository Layout](#repository-layout) · [About & License](#about--license)
+[Skills](#whats-included) · [How It Works](#how-it-works) · [Quick Start](#quick-start) · [Layout](#repository-layout) · [Support](#about--support)
 
 </div>
 
@@ -108,8 +109,8 @@ genialstudios-unity/
 
 ---
 
-## About & License
+## About & Support
 
-Created and maintained by **GenialStudios** to keep Unity 6+ codebases clean, modular, and consistent across human and AI-assisted development. Issues, ideas, and pull requests are welcome.
+Created and maintained by **GenialStudios** using **AI-assisted development** to keep Unity 6+ codebases clean, modular, and consistent across human and agent workflows. Issues, ideas, and pull requests are welcome.
 
 Provided as-is under the [MIT License](LICENSE).
