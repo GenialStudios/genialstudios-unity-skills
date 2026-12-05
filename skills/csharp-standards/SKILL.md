@@ -1,6 +1,6 @@
 ---
-name: unity-csharp-standards
-description: C# coding standards, naming conventions, explicit typing, concise logic, DRY, overload chaining, and external XML documentation for Unity projects. Use whenever writing, reviewing, or refactoring C# scripts.
+name: csharp-standards
+description: Opinionated C# coding standards for Unity projects: explicit typing (no var), zero inline comments with external XML <include> docs, naming conventions, explicit Get/Set methods, System.Action events (no UnityEvent), concise flat control flow, KISS/DRY, and progressive overload chaining. Make sure to use this skill whenever writing, reviewing, or refactoring any Unity C# script.
 ---
 
 # Unity C# Coding Standards
@@ -114,7 +114,7 @@ Expose internal state through explicit methods rather than public fields or C# p
 
 Group all classes under a namespace that reflects both the studio root and the module folder hierarchy.
 
-- **Studio Root**: Use `GenialStudios` (or `GenialStudios.<ProjectName>`) as the root namespace.
+- **Studio Root**: Use `GenialStudios` (or `GenialStudios.<ProjectName>`) as the default root namespace — external adopters may substitute their own studio or project root namespace consistently across the codebase.
 - **Domain Grouping**: Group related functionality by domain (`GenialStudios.Gameplay`, `GenialStudios.UI`).
 - **Folder Alignment**: Namespaces must mirror the folder path under `Assets/!_Project/Scripts/`.
 

@@ -1,6 +1,6 @@
 ---
-name: unity-input-system
-description: Standards for configuring and programming Unity's New Input System, including project setup, Input Action Assets, generated C# input classes, and runtime interactive rebinding. Use whenever implementing player input, action maps, or control rebinding.
+name: input-system
+description: Standards for configuring and programming Unity's New Input System (com.unity.inputsystem), including Active Input Handling setup, state-driven .inputactions Action Maps, generated C# wrapper lifecycle, and runtime interactive rebinding with JSON persistence. Make sure to use this skill whenever implementing player controls, Action Maps, input readers, or control rebinding in Unity.
 ---
 
 # Unity New Input System Standards

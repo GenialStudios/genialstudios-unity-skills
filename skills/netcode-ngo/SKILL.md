@@ -1,11 +1,11 @@
 ---
-name: unity-netcode-ngo
-description: Standards for gameplay networking with Unity Netcode for GameObjects (NGO), covering NetworkBehaviour lifecycle, NetworkVariable permissions and reactivity, and ServerRpc/ClientRpc authority validation. Use when writing or reviewing NetworkBehaviour scripts, NetworkVariables, or RPCs.
+name: netcode-ngo
+description: Code-level standards for Unity Netcode for GameObjects (NGO): NetworkBehaviour spawn/despawn lifecycle, explicit NetworkVariable permissions, reactive OnValueChanged syncing, server authority guards, and RPC parameter validation. Complements the official Unity plugin's build-multiplayer-game skill without duplicating matchmaking, Relay, or transport setup. Make sure to use this skill whenever writing or reviewing NetworkBehaviour scripts, NetworkVariables, or RPCs.
 ---
 
 # Unity Netcode for GameObjects (NGO) Standards
 
-Gameplay networking rules for `Unity.Netcode` (`NetworkBehaviour`, `NetworkVariable<T>`, and RPC authority). Complement this skill with `setup-multiplayer-services` when configuring sessions, matchmaking, or Relay.
+Code-level gameplay networking rules for `Unity.Netcode` (`NetworkBehaviour`, `NetworkVariable<T>`, and RPC authority). For network topology, sessions, matchmaking, Relay, or connection troubleshooting, defer to the official Unity plugin's `build-multiplayer-game` skill so responsibilities never overlap.
 
 ## References
 

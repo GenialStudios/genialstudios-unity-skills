@@ -1,11 +1,11 @@
 {
   "name": "genialstudios-unity",
   "displayName": "GenialStudios Unity Standards",
-  "version": "0.1.0",
-  "description": "GenialStudios C# coding standards, clean MonoBehaviour architecture, Netcode for GameObjects (NGO), New Input System, project structure, refactoring safety, and NUnit testing skills for Unity 6+.",
+  "version": "0.2.0",
+  "description": "Opinionated Unity 6+ engineering standards for Antigravity: C# code purity, MonoBehaviour architecture, GC/pooling/Addressables, project structure, New Input System, Netcode for GameObjects (NGO), NUnit testing, and refactoring safety. Designed to complement the official Unity plugin without overlap.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Review and refactor this script following GenialStudios C# and architecture standards.",
+    "Review and refactor this script following csharp-standards and monobehaviour-architecture.",
     "Set up a new module under Assets/!_Project/ with Runtime, Editor, and EditMode test .asmdef files.",
     "Create a server-authoritative NetworkBehaviour with reactive NetworkVariables and validated RPCs."
   ],
@@ -13,4 +13,3 @@
     "name": "GenialStudios"
   }
 }
-

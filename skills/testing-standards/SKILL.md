@@ -1,6 +1,6 @@
 ---
-name: unity-testing-standards
-description: Standards for writing Unity Edit Mode and Play Mode unit/integration tests using NUnit and Unity Test Runner (AAA pattern, Assert.That constraint model, Awaitable async tests, and .asmdef isolation). Use when creating or modifying tests in Unity.
+name: testing-standards
+description: Standards for writing deterministic Unity Edit Mode and Play Mode tests using NUnit and Unity Test Runner: AAA pattern, Assert.That constraint model, Awaitable async tests, clean SetUp/TearDown lifecycle, and test .asmdef isolation. Make sure to use this skill whenever creating, updating, or reviewing unit or integration tests in Unity.
 ---
 
 # Unity Testing Standards

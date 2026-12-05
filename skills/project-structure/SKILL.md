@@ -1,6 +1,6 @@
 ---
-name: unity-project-structure
-description: Unity project directory layout (! _Project root isolation), asset and script organization, Assembly Definition (.asmdef) creation/naming/dependency rules, and Prefab internal hierarchy standards. Use when creating folders, moving assets, adding scripts, configuring .asmdef files, or structuring Prefabs.
+name: project-structure
+description: Unity project directory layout (Assets/!_Project/ root isolation), asset and script folder taxonomy, Assembly Definition (.asmdef) creation/naming/unidirectional dependency rules, and Prefab child hierarchy conventions. Make sure to use this skill whenever creating folders, moving assets, adding scripts, configuring .asmdef files, or structuring Prefabs in Unity.
 ---
 
 # Unity Project Organization, Assemblies, and Prefab Structure
@@ -67,7 +67,7 @@ Use `.asmdef` files to minimize recompilation scope and enforce architectural bo
 
 Ensure assembly names match the `GenialStudios` namespace hierarchy.
 
-1. **Name Format**: Use `GenialStudios.<Module>` (or `GenialStudios.<Project>.<Module>`), such as `GenialStudios.Core`, `GenialStudios.Gameplay`, `GenialStudios.UI`.
+1. **Name Format**: Use `GenialStudios.<Module>` (or `<YourStudio>.<Module>` if adopting this plugin outside GenialStudios), such as `GenialStudios.Core`, `GenialStudios.Gameplay`, `GenialStudios.UI`.
 2. **Filename Match**: The `.asmdef` filename must match the `"name"` field inside the JSON file (`GenialStudios.Core.asmdef`).
 3. **Root Namespace**: Set `"rootNamespace"` inside the `.asmdef` to match the assembly name.
 

@@ -1,6 +1,6 @@
 ---
-name: unity-refactoring-safety
-description: Safety policies for refactoring, renaming identifiers/files, structural architectural changes, and human-in-the-loop confirmation in Unity projects. Use before renaming types/members/serialized fields, moving classes across namespaces, or executing multi-file refactors.
+name: refactoring-safety
+description: Guardrails for safe Unity refactoring: Sacred Names policy (no unsolicited renames), [SerializeField] serialization protection with [FormerlySerializedAs], namespace/folder move approval, and pre-flight impact summaries. Make sure to use this skill before renaming types, methods, serialized fields, or files, moving classes across namespaces, or running multi-file refactors in Unity.
 ---
 
 # Unity Refactoring and Agent Safety Policies
