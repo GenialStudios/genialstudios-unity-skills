@@ -1,8 +1,8 @@
 {
   "name": "genialstudios-unity",
   "displayName": "GenialStudios Unity Standards",
-  "version": "0.2.0",
-  "description": "Opinionated Unity 6+ engineering standards for Antigravity: C# code purity, MonoBehaviour architecture, GC/pooling/Addressables, project structure, New Input System, Netcode for GameObjects (NGO), NUnit testing, and refactoring safety. Designed to complement the official Unity plugin without overlap.",
+  "version": "0.3.0",
+  "description": "Opinionated Unity 6+ engineering standards for Antigravity: C# code purity, MonoBehaviour architecture, GC/pooling/Addressables, project structure, New Input System, Cinemachine 3 cameras, Netcode for GameObjects (NGO), NUnit testing, and refactoring safety. Designed to complement the official Unity plugin without overlap.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Review and refactor this script following csharp-standards and monobehaviour-architecture.",

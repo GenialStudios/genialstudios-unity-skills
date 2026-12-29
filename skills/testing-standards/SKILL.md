@@ -1,6 +1,6 @@
 ---
 name: testing-standards
-description: Standards for writing deterministic Unity Edit Mode and Play Mode tests using NUnit and Unity Test Runner: AAA pattern, Assert.That constraint model, Awaitable async tests, clean SetUp/TearDown lifecycle, and test .asmdef isolation. Make sure to use this skill whenever creating, updating, or reviewing unit or integration tests in Unity.
+description: Standards for writing deterministic Unity Edit Mode and Play Mode tests using NUnit and Unity Test Runner: AAA pattern, Assert.That constraint model, Awaitable async tests, characterization tests before refactoring, clean SetUp/TearDown lifecycle, and test .asmdef isolation. Make sure to use this skill whenever creating, updating, or reviewing unit or integration tests in Unity.
 ---
 
 # Unity Testing Standards
@@ -56,3 +56,14 @@ Validate asynchronous gameplay operations using Unity 6 `Awaitable`.
 2. **No Gameplay Coroutines**: Only use `[UnityTest]` returning `IEnumerator` when required by legacy test runner APIs; never introduce Coroutines into production classes under test.
 
 **→ Code: `references/play-mode-tests.cs`**
+
+---
+
+## 5. Characterization Tests (Safety Net Before Refactoring)
+
+Before refactoring legacy, complex, or untested code, write **characterization tests** that record what the code actually does today — even if its current structure is far from ideal.
+
+1. **Pin Existing Behavior First**: Write tests asserting current outputs, fallbacks, edge cases, and error paths *against the untouched production code* and confirm they pass before making structural edits.
+2. **Never Change Behavior While Refactoring**: Keep characterization tests green throughout every incremental refactor step; if one fails, you introduced an unintended behavior change.
+3. **Prefer Fast Edit Mode Nets**: Extract or target pure C# logic (resolvers, parsers, state rules, math/layout helpers) in Edit Mode so the safety net runs quickly; use Play Mode only for `MonoBehaviour` lifecycle or physics contracts.
+4. **Cover High-Risk Boundaries**: Explicitly test `null`/empty inputs, legacy aliases, default branches, boundary thresholds, and serialization/JSON wire formats before simplifying conditionals.

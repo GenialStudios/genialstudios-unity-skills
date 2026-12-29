@@ -23,13 +23,15 @@ Always enforce these engineering standards when writing, reviewing, or refactori
    - Isolate all first-party project assets under `Assets/!_Project/`.
    - Maintain strict `.asmdef` separation (`Runtime`, `Editor`, `Tests`) with unidirectional dependencies.
 
-5. **Domain Standards (`input-system`, `netcode-ngo`, `testing-standards`)**:
+5. **Domain Standards (`input-system`, `cinemachine`, `netcode-ngo`, `testing-standards`)**:
    - Use the New Input System with generated C# classes exclusively; never use legacy `UnityEngine.Input`.
+   - Use Unity 6 Cinemachine 3 (`Unity.Cinemachine`, `CinemachineBrain` + priority `CinemachineCamera` rigs) for dynamic 3D/2D camera follow, smooth blends, and station framing rather than manual camera-lerp scripts; never use legacy Cinemachine 2 (`CinemachineVirtualCamera`).
    - For Netcode for GameObjects, initialize in `OnNetworkSpawn`, clean up in `OnNetworkDespawn`, declare explicit `NetworkVariable` permissions, and validate server authority on all RPCs. Defer network topology, Relay, and session setup to the official Unity plugin (`build-multiplayer-game`).
    - Structure Edit Mode and Play Mode tests using the AAA pattern, NUnit `Assert.That` constraints, and `Awaitable` async tests.
 
 6. **Refactoring Safety (`refactoring-safety`)**:
-   - Treat existing identifiers and `[SerializeField]` fields as sacred: never rename existing classes, methods, fields, or files without explicit user approval.
+   - Treat existing identifiers and `[SerializeField]` fields as sacred: never rename existing classes, methods, fields, or files without explicit user approval (and `[FormerlySerializedAs]` when preserving serialized data).
+   - Before refactoring complex or legacy code, lock in current behavior with characterization tests (`testing-standards`) and verify complexity reduction before/after with `lizard` (target CCN `≤ 10`, max nesting `≤ 3`, named constants, guard clauses, lookup tables, and DRY helpers).
 
 7. **Editor Verification**:
    - After C# edits, verify compilation and console errors using the official Unity plugin (`unity-cli` / `unity-pipeline`) when available, preserving `.meta` files and GUIDs on any asset move or deletion.
